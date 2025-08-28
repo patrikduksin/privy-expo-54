@@ -10,6 +10,11 @@
     "web": "expo start --web",
     "lint": "expo lint"
   },
+  "expo": {
+    "install": {
+      "exclude": ["react-native", "react-native-webview"]
+    }
+  },
   "dependencies": {
     "@ethersproject/shims": "^5.8.0",
     "@expo/vector-icons": "^15.0.0",
